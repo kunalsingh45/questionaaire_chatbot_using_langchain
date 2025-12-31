@@ -4,19 +4,42 @@
   "description": "",
   "main": "index.js",
   "type": "module",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node src/index.js"
+  "private": true,
+  "engines": {
+    "node": ">= 14.0.0",
+    "npm": ">= 6.0.0"
   },
+  "homepage": "",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": "",
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "scripts": {
+    "build": "tsc",
+    "start": "node ./dist/index.js",
+    "dev": "ts-node --esm ./src/index.ts"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.6",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
   "dependencies": {
+    "@langchain/classic": "^1.0.7",
+    "@langchain/community": "^1.0.0",
     "@langchain/core": "^1.0.3",
-    "@langchain/google-genai": "^1.0.1",
-    "@langchain/openai": "^1.0.0",
+    "@langchain/google-genai": "^2.0.0",
+    "cheerio": "^1.1.2",
+    "cli-progress": "^3.12.0",
     "cors": "^2.8.5",
-    "dotenv": "^17.2.3",
-    "express": "^5.1.0"
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "langchain": "^1.0.3",
+    "pdf-parse": "^1.1.1"
   }
 }

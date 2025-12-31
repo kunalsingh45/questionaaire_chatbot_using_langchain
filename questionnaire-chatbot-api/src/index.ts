@@ -1,7 +1,7 @@
 
 import express from 'express';
 import cors from "cors";
-import { getAnswer } from './chatAnswer.js';
+import { getAnswer } from './chatAnswer';
 
 const app = express();
 const PORT = process.env.PORT || 3001;

@@ -4,7 +4,7 @@ import { PromptTemplate } from "@langchain/core/prompts";
 import { StringOutputParser } from "@langchain/core/output_parsers";
 
 
-export const getAnswer = async (question) => {
+export const getAnswer = async (question: string) => {
     const prompt = PromptTemplate.fromTemplate(
         `Answer the question below:
         Question: {question}`);
